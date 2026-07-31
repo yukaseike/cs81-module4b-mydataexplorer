@@ -34,6 +34,8 @@ function averageSleep() {
   console.log("Average sleep: " + avg.toFixed(1) + " hrs");
 }
 
+// Note: since each day has a unique mood this week, this just returns
+// whichever mood appears first in the loop rather than a true "most frequent"
 function mostFrequentMood() {
   let moodCounts = {};
   for (let day of weekData) {
