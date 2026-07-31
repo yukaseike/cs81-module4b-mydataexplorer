@@ -70,3 +70,6 @@ findHighestScreenTime();
 averageSleep();
 mostFrequentMood();
 correlateCaffeineToFocus();
+
+console.log("\nReflection:");
+console.log("I expected more caffeine to mean better focus, but my highest-focus days actually had the lowest caffeine intake.");
